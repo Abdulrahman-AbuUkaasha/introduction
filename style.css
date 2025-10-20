@@ -1,0 +1,31 @@
+.introduction {
+    background-color: blueviolet;
+    font-size: large;
+    color: aliceblue;
+}
+
+#fist-css, h2 {
+  background-color: blueviolet;
+    font-size: large;
+    color: aliceblue;  
+}
+
+p {
+  color: aqua;
+  background-color: darkgray;
+}
+
+.form {
+  background-image: url('./assets/john-deere-tractors-oem-e1585944028287.jpg');
+  background-repeat: no-repeat;
+  background-size: 800px;
+  background-position: top right;
+  background-attachment: fixed;
+}
+
+#tbl{
+  background-color: bisque;
+  border: solid 2px;
+  color: darkcyan;
+  margin-top: 20px;
+}

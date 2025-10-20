@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.gridcontainer{
+    background-color: aquamarine;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    padding: 20px;
+}
+
+.gridcontainer div{
+    background-color: violet;
+    color: 20px;
+    font-size: 20px;
+    height: 80px;
+    padding: 20px;
+    text-align: center;
+    width: 80px;
+}
+
+ 
